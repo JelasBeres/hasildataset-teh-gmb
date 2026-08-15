@@ -1,0 +1,5 @@
+HASIL ENSEMBLE F87+XBOOST + TTA (608 validasi)
+  Accuracy   : 88.16%
+  Precision  : 88.73%
+  Recall     : 88.16%
+  F1 weighted: 88.10%

@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Output artifacts (weights)
+*.npy
+*.pkl

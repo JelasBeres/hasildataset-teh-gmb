@@ -1,0 +1,6 @@
+Found 608 images belonging to 12 classes.
+[18:29:14] === DISTILL student Xception (RESUME dari checkpoint distill) alpha=0.7 T=3.0 lr=1e-05 max_ep=30 ===
+Found 2458 images belonging to 12 classes.
+[18:43:01] distill ep1: loss=0.0742 acc=1.0000 val_loss=0.1915 val_acc=0.8602
+[18:56:36] distill ep2: loss=0.0856 acc=0.9841 val_loss=0.1965 val_acc=0.8618
+[19:12:02] distill ep3: loss=0.0804 acc=0.9915 val_loss=0.1918 val_acc=0.8520

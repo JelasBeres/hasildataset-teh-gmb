@@ -1,0 +1,6 @@
+HASIL WARM-START (uji 2 epoch, dari MODEL_FINAL_ACC87)
+  Accuracy   : 86.68%
+  Precision  : 87.72%
+  Recall     : 86.68%
+  F1 weighted: 86.53%
+  F1 macro   : 86.51%

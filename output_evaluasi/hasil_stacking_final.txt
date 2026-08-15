@@ -1,0 +1,24 @@
+STACKING ENSEMBLE 6 CNN + RANDOM FOREST (hasil akhir, 608 validasi)
+Metrik = out-of-fold (5-fold CV) — jujur untuk data baru
+Model: ['final87', 'xception_boost', 'vgg16_boost', 'vgg16', 'inception', 'xception']
+Acc=90.79% P=90.80% R=90.79% F1w=90.72% F1m=90.76%
+
+              precision    recall  f1-score   support
+
+       GMB 1     0.9057    0.9231    0.9143        52
+      GMB 10     0.8148    0.8462    0.8302        52
+      GMB 11     0.8704    0.8704    0.8704        54
+       GMB 2     0.9565    0.8980    0.9263        49
+       GMB 3     0.9245    0.9608    0.9423        51
+       GMB 4     0.8936    0.7925    0.8400        53
+       GMB 5     0.9804    1.0000    0.9901        50
+       GMB 6     1.0000    1.0000    1.0000        54
+       GMB 7     0.8636    0.7917    0.8261        48
+       GMB 8     0.9130    0.9767    0.9438        43
+       GMB 9     0.8868    0.9038    0.8952        52
+     GMB TRI     0.8868    0.9400    0.9126        50
+
+    accuracy                         0.9079       608
+   macro avg     0.9080    0.9086    0.9076       608
+weighted avg     0.9080    0.9079    0.9072       608
+

@@ -1,0 +1,7 @@
+TABEL PERBANDINGAN MODEL TFLITE (ANDROID) - 608 validasi, resize NEAREST
+
+Model                      Input      Acc     Prec   Recall       F1   Ukuran   Infer/Img
+VGG16                    224x224   74.01%   74.67%   74.01%   73.54%    14.1MB     112.6ms
+GoogLeNet/InceptionV3    299x299   69.57%   70.06%   69.57%   69.47%    21.1MB      81.2ms
+Xception (komparasi)     299x299   71.55%   72.34%   71.55%   71.37%    20.6MB     273.0ms
+Xception (terbaik)       299x299   86.51%   87.55%   86.51%   86.32%    21.1MB     272.2ms

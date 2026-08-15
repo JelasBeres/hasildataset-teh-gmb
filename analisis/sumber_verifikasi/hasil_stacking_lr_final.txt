@@ -1,0 +1,24 @@
+STACKING 6 CNN + LOGISTIC REGRESSION (deployable, hasil skripsi 90%+)
+Metrik = out-of-fold (5-fold CV)
+Model: ['final87', 'xception_boost', 'vgg16_boost', 'vgg16', 'inception', 'xception']
+Acc=90.95% P=91.06% R=90.95% F1w=90.92% F1m=90.92%
+
+              precision    recall  f1-score   support
+
+       GMB 1     0.9057    0.9231    0.9143        52
+      GMB 10     0.8036    0.8654    0.8333        52
+      GMB 11     0.8727    0.8889    0.8807        54
+       GMB 2     0.9184    0.9184    0.9184        49
+       GMB 3     0.9423    0.9608    0.9515        51
+       GMB 4     0.9149    0.8113    0.8600        53
+       GMB 5     0.9804    1.0000    0.9901        50
+       GMB 6     1.0000    1.0000    1.0000        54
+       GMB 7     0.8864    0.8125    0.8478        48
+       GMB 8     0.8913    0.9535    0.9213        43
+       GMB 9     0.9362    0.8462    0.8889        52
+     GMB TRI     0.8704    0.9400    0.9038        50
+
+    accuracy                         0.9095       608
+   macro avg     0.9102    0.9100    0.9092       608
+weighted avg     0.9106    0.9095    0.9092       608
+

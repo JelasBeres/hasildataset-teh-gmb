@@ -1,0 +1,30 @@
+[03:44:33] === TRAIN INCEPTION | size=299 batch=16 epochs1=8 epochs2=10 finetune=50 ===
+[03:44:33] Train=2458 Val=608 Kelas=12
+[03:44:33] Labels: ['GMB 1 - TUA-20260507T122519Z-3-001', 'GMB 10 - TUA-20260507T123949Z-3-001', 'GMB 11 - TUA-20260507T123952Z-3-001', 'GMB 2 - TUA-20260507T123928Z-3-001', 'GMB 3 - TUA-20260507T123933Z-3-001', 'GMB 4 - TUA-20260507T123934Z-3-001', 'GMB 5 - TUA-20260507T123939Z-3-001', 'GMB 6 - TUA-20260507T123940Z-3-001', 'GMB 7 - TUA-20260507T123942Z-3-001', 'GMB 8 - TUA -20260507T123943Z-3-001', 'GMB 9 - TUA-20260507T123947Z-3-001', 'GMB TRI - TUA-20260507T123954Z-3-001']
+[03:44:35] STAGE 1: head training (base freeze, lr 1e-3)
+[03:48:19]   S1 epoch 1: loss=0.0376 acc=0.2531 val_loss=0.0248 val_acc=0.4342
+[03:52:01]   S1 epoch 2: loss=0.0257 acc=0.4235 val_loss=0.0216 val_acc=0.4918
+[03:55:34]   S1 epoch 3: loss=0.0226 acc=0.4744 val_loss=0.0191 val_acc=0.5378
+[03:59:05]   S1 epoch 4: loss=0.0209 acc=0.5175 val_loss=0.0195 val_acc=0.5099
+[04:02:36]   S1 epoch 5: loss=0.0191 acc=0.5480 val_loss=0.0159 val_acc=0.6036
+[04:06:10]   S1 epoch 6: loss=0.0180 acc=0.5647 val_loss=0.0169 val_acc=0.5493
+[04:09:48]   S1 epoch 7: loss=0.0178 acc=0.5671 val_loss=0.0160 val_acc=0.6168
+[04:13:22]   S1 epoch 8: loss=0.0168 acc=0.5928 val_loss=0.0153 val_acc=0.6020
+[04:13:22] STAGE 1 selesai dalam 28.8 mnt, best -> output_evaluasi\best_inception_head.keras
+[04:13:22] STAGE 2: fine-tune (unfreeze layer terakhir, lr 1e-5)
+[04:17:29]   S1 epoch 1: loss=0.0257 acc=0.4304 val_loss=0.0168 val_acc=0.6102
+[04:21:28]   S1 epoch 2: loss=0.0185 acc=0.5618 val_loss=0.0157 val_acc=0.6217
+[04:25:29]   S1 epoch 3: loss=0.0162 acc=0.6005 val_loss=0.0148 val_acc=0.6299
+[04:29:28]   S1 epoch 4: loss=0.0150 acc=0.6306 val_loss=0.0140 val_acc=0.6480
+[04:33:25]   S1 epoch 5: loss=0.0131 acc=0.6603 val_loss=0.0132 val_acc=0.6727
+[04:37:20]   S1 epoch 6: loss=0.0123 acc=0.6680 val_loss=0.0130 val_acc=0.6760
+[04:41:16]   S1 epoch 7: loss=0.0113 acc=0.7055 val_loss=0.0125 val_acc=0.6727
+[04:45:10]   S1 epoch 8: loss=0.0106 acc=0.7095 val_loss=0.0122 val_acc=0.6875
+[04:49:00]   S1 epoch 9: loss=0.0097 acc=0.7274 val_loss=0.0120 val_acc=0.6826
+[04:52:49]   S1 epoch 10: loss=0.0088 acc=0.7543 val_loss=0.0118 val_acc=0.6924
+[04:52:49] STAGE 2 selesai dalam 39.4 mnt, best -> output_evaluasi\best_inception_full.keras
+[04:52:49] TOTAL 68.2 mnt
+[04:53:37] Probalitas validasi disimpan -> output_evaluasi\proba_val_inception.npy
+[04:53:37] =======================================================
+[04:53:37] FINAL INCEPTION: Acc=69.24% P=69.66% R=69.24% F1w=69.01% F1m=68.91%
+[04:53:37] Hasil: output_evaluasi\hasil_evaluasi_full_inception.txt

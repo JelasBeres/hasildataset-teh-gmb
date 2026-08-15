@@ -1,0 +1,7 @@
+VGG16                    Acc= 74.34%  P= 74.78%  R= 74.34%  F1w= 73.85%  F1m= 73.64%
+INCEPTION                Acc= 69.24%  P= 69.66%  R= 69.24%  F1w= 69.01%  F1m= 68.91%
+XCEPTION                 Acc= 71.71%  P= 72.87%  R= 71.71%  F1w= 71.61%  F1m= 71.61%
+ENSEMBLE VGG16+INCEPTION+XCEPTION Acc= 79.93%  P= 80.20%  R= 79.93%  F1w= 79.72%  F1m= 79.64%
+ENSEMBLE (tanpa VGG16)   Acc= 75.49%  P= 75.90%  R= 75.49%  F1w= 75.23%  F1m= 75.21%
+ENSEMBLE (tanpa INCEPTION) Acc= 76.97%  P= 77.69%  R= 76.97%  F1w= 76.80%  F1m= 76.58%
+ENSEMBLE (tanpa XCEPTION) Acc= 78.95%  P= 78.86%  R= 78.95%  F1w= 78.63%  F1m= 78.54%

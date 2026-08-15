@@ -1,0 +1,13 @@
+[23:11:05] === DISTILL student Xception (mulai dari MODEL_FINAL_ACC87) alpha=0.7 T=3.0 lr=1e-05 max_ep=30 ===
+[23:25:56] distill ep1: loss=0.0996 acc=0.0000 val_loss=0.1900 val_acc=0.0000
+[23:39:54] === DISTILL student Xception (mulai dari MODEL_FINAL_ACC87) alpha=0.7 T=3.0 lr=1e-05 max_ep=30 ===
+[00:08:17] === DISTILL student Xception (mulai dari MODEL_FINAL_ACC87) alpha=0.7 T=3.0 lr=1e-05 max_ep=30 ===
+[00:35:30] === DISTILL student Xception (mulai dari MODEL_FINAL_ACC87) alpha=0.7 T=3.0 lr=1e-05 max_ep=30 ===
+[01:02:40] === DISTILL student Xception (mulai dari MODEL_FINAL_ACC87) alpha=0.7 T=3.0 lr=1e-05 max_ep=30 ===
+[01:16:48] distill ep1: loss=0.0996 acc=0.9760 val_loss=0.1900 val_acc=0.8668
+[01:30:51] distill ep2: loss=0.0921 acc=0.9825 val_loss=0.1948 val_acc=0.8553
+[18:02:44] === DISTILL student Xception (RESUME dari checkpoint distill) alpha=0.7 T=3.0 lr=1e-05 max_ep=30 ===
+[18:29:14] === DISTILL student Xception (RESUME dari checkpoint distill) alpha=0.7 T=3.0 lr=1e-05 max_ep=30 ===
+[18:43:01] distill ep1: loss=0.0742 acc=1.0000 val_loss=0.1915 val_acc=0.8602
+[18:56:36] distill ep2: loss=0.0856 acc=0.9841 val_loss=0.1965 val_acc=0.8618
+[19:12:02] distill ep3: loss=0.0804 acc=0.9915 val_loss=0.1918 val_acc=0.8520

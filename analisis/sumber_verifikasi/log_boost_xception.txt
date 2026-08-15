@@ -1,0 +1,10 @@
+[12:44:46] === BOOST XCEPTION (unfreeze semua, lr 3e-05, max 25 epoch) ===
+[13:00:16] === BOOST XCEPTION (unfreeze semua, lr 3e-05, max 25 epoch) ===
+[13:13:57] xception ep1: loss=0.0088 acc=0.7571 val_loss=0.0092 val_acc=0.7451
+[13:27:13] xception ep2: loss=0.0049 acc=0.8495 val_loss=0.0079 val_acc=0.7697
+[13:58:17] === BOOST XCEPTION (RESUME dari checkpoint boost) lr=3e-05 max_epochs=25 ===
+[14:11:51] xception ep1: loss=0.0005 acc=0.9894 val_loss=0.0071 val_acc=0.7812
+[14:25:02] xception ep2: loss=0.0003 acc=0.9963 val_loss=0.0068 val_acc=0.7812
+[14:38:15] xception ep3: loss=0.0023 acc=0.9247 val_loss=0.0059 val_acc=0.8257
+[14:51:28] xception ep4: loss=0.0010 acc=0.9638 val_loss=0.0061 val_acc=0.8240
+[16:36:16] xception ep5: loss=0.0008 acc=0.9699 val_loss=0.0061 val_acc=0.8224

@@ -1,0 +1,30 @@
+[04:59:04] === TRAIN XCEPTION | size=299 batch=16 epochs1=8 epochs2=10 finetune=50 ===
+[04:59:04] Train=2458 Val=608 Kelas=12
+[04:59:04] Labels: ['GMB 1 - TUA-20260507T122519Z-3-001', 'GMB 10 - TUA-20260507T123949Z-3-001', 'GMB 11 - TUA-20260507T123952Z-3-001', 'GMB 2 - TUA-20260507T123928Z-3-001', 'GMB 3 - TUA-20260507T123933Z-3-001', 'GMB 4 - TUA-20260507T123934Z-3-001', 'GMB 5 - TUA-20260507T123939Z-3-001', 'GMB 6 - TUA-20260507T123940Z-3-001', 'GMB 7 - TUA-20260507T123942Z-3-001', 'GMB 8 - TUA -20260507T123943Z-3-001', 'GMB 9 - TUA-20260507T123947Z-3-001', 'GMB TRI - TUA-20260507T123954Z-3-001']
+[04:59:05] STAGE 1: head training (base freeze, lr 1e-3)
+[05:04:06]   S1 epoch 1: loss=0.0354 acc=0.2783 val_loss=0.0280 val_acc=0.4293
+[05:08:58]   S1 epoch 2: loss=0.0261 acc=0.4251 val_loss=0.0244 val_acc=0.4556
+[05:13:48]   S1 epoch 3: loss=0.0231 acc=0.4788 val_loss=0.0222 val_acc=0.4918
+[05:18:38]   S1 epoch 4: loss=0.0208 acc=0.5256 val_loss=0.0217 val_acc=0.4885
+[05:23:28]   S1 epoch 5: loss=0.0201 acc=0.5354 val_loss=0.0207 val_acc=0.5329
+[05:28:21]   S1 epoch 6: loss=0.0185 acc=0.5618 val_loss=0.0204 val_acc=0.5312
+[05:33:11]   S1 epoch 7: loss=0.0179 acc=0.5667 val_loss=0.0203 val_acc=0.5230
+[05:38:01]   S1 epoch 8: loss=0.0174 acc=0.5924 val_loss=0.0199 val_acc=0.5280
+[05:38:01] STAGE 1 selesai dalam 38.9 mnt, best -> output_evaluasi\best_xception_head.keras
+[05:38:01] STAGE 2: fine-tune (unfreeze layer terakhir, lr 1e-5)
+[05:44:39]   S1 epoch 1: loss=0.0302 acc=0.3698 val_loss=0.0204 val_acc=0.5148
+[05:51:10]   S1 epoch 2: loss=0.0210 acc=0.5317 val_loss=0.0196 val_acc=0.5493
+[05:57:40]   S1 epoch 3: loss=0.0166 acc=0.6058 val_loss=0.0170 val_acc=0.5905
+[11:52:32]   S1 epoch 4: loss=0.0143 acc=0.6526 val_loss=0.0156 val_acc=0.6151
+[12:00:19]   S1 epoch 5: loss=0.0121 acc=0.6908 val_loss=0.0143 val_acc=0.6497
+[12:08:04]   S1 epoch 6: loss=0.0109 acc=0.7201 val_loss=0.0134 val_acc=0.6645
+[12:15:49]   S1 epoch 7: loss=0.0095 acc=0.7490 val_loss=0.0127 val_acc=0.6711
+[12:23:36]   S1 epoch 8: loss=0.0086 acc=0.7665 val_loss=0.0120 val_acc=0.6941
+[12:31:27]   S1 epoch 9: loss=0.0077 acc=0.7937 val_loss=0.0116 val_acc=0.7056
+[12:39:17]   S1 epoch 10: loss=0.0068 acc=0.8096 val_loss=0.0110 val_acc=0.7171
+[12:39:17] STAGE 2 selesai dalam 421.3 mnt, best -> output_evaluasi\best_xception_full.keras
+[12:39:17] TOTAL 460.2 mnt
+[12:40:32] Probalitas validasi disimpan -> output_evaluasi\proba_val_xception.npy
+[12:40:33] =======================================================
+[12:40:33] FINAL XCEPTION: Acc=71.71% P=72.87% R=71.71% F1w=71.61% F1m=71.61%
+[12:40:33] Hasil: output_evaluasi\hasil_evaluasi_full_xception.txt
